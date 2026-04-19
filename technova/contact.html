@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — TechNova</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">Tech<span>Nova</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html" class="active nav-cta">Contact Us</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<section class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="section-label">Contact Us</div>
+  <h1 class="section-title" style="font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 1rem;">
+    Let's Start a<br><span style="color: var(--accent);">Conversation</span>
+  </h1>
+  <p style="color: var(--muted); max-width: 480px; margin: 0 auto; font-size: 1.05rem;">
+    Have a project in mind or just want to learn more? We'd love to hear from you.
+  </p>
+</section>
+
+<div class="divider"></div>
+
+<section>
+  <div class="contact-grid">
+
+    <!-- INFO -->
+    <div class="fade-in">
+      <div class="section-label">Reach Us</div>
+      <h2 class="section-title" style="font-size:1.8rem; margin-bottom:2rem;">Get in Touch</h2>
+
+      <div class="contact-info-item">
+        <div class="contact-icon">📧</div>
+        <div>
+          <div style="font-weight:600; margin-bottom:0.2rem;">Email</div>
+          <div style="color:var(--muted); font-size:0.9rem;">hello@technova.io</div>
+        </div>
+      </div>
+
+      <div class="contact-info-item">
+        <div class="contact-icon">📞</div>
+        <div>
+          <div style="font-weight:600; margin-bottom:0.2rem;">Phone</div>
+          <div style="color:var(--muted); font-size:0.9rem;">+966 50 000 0000</div>
+        </div>
+      </div>
+
+      <div class="contact-info-item">
+        <div class="contact-icon">📍</div>
+        <div>
+          <div style="font-weight:600; margin-bottom:0.2rem;">Location</div>
+          <div style="color:var(--muted); font-size:0.9rem;">Jeddah, Saudi Arabia</div>
+        </div>
+      </div>
+
+      <div class="contact-info-item">
+        <div class="contact-icon">🕐</div>
+        <div>
+          <div style="font-weight:600; margin-bottom:0.2rem;">Business Hours</div>
+          <div style="color:var(--muted); font-size:0.9rem;">Sun – Thu, 9:00 AM – 6:00 PM</div>
+        </div>
+      </div>
+
+      <div style="margin-top:2rem; padding:1.5rem; background:var(--surface); border:1px solid var(--border); border-radius:12px;">
+        <p style="font-size:0.9rem; color:var(--muted); line-height:1.7;">
+          ⚡ <strong style="color:var(--text);">Quick response guaranteed.</strong><br>
+          We typically respond to all inquiries within <strong style="color:var(--accent);">24 hours</strong> on business days.
+        </p>
+      </div>
+    </div>
+
+    <!-- FORM -->
+    <div class="contact-form fade-in">
+      <h3 style="font-family:'Syne',sans-serif; font-size:1.2rem; margin-bottom:1.5rem;">Send Us a Message</h3>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="firstName">First Name *</label>
+          <input type="text" id="firstName" placeholder="Ahmed" required>
+        </div>
+        <div class="form-group">
+          <label for="lastName">Last Name *</label>
+          <input type="text" id="lastName" placeholder="Salem" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" placeholder="ahmed@example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="+966 50 000 0000">
+      </div>
+
+      <div class="form-group">
+        <label for="service">Service Interested In *</label>
+        <select id="service" required>
+          <option value="" disabled selected>Select a service...</option>
+          <option value="web">Web Design & Development</option>
+          <option value="mobile">Mobile App Development</option>
+          <option value="ui">UI/UX Design</option>
+          <option value="cloud">Cloud Solutions</option>
+          <option value="security">Cybersecurity</option>
+          <option value="consulting">IT Consulting</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message *</label>
+        <textarea id="message" placeholder="Tell us about your project or question..." required></textarea>
+      </div>
+
+      <button type="button" class="btn btn-primary" id="submitBtn" style="width:100%; justify-content:center;">
+        Send Message →
+      </button>
+
+      <div class="form-msg" id="formMsg">
+        ✓ Thank you! Your message has been sent. We'll get back to you within 24 hours.
+      </div>
+
+      <p style="color:var(--muted); font-size:0.8rem; margin-top:1rem; text-align:center;">
+        By submitting, you agree to our privacy policy. We never share your information.
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Tech<span>Nova</span></div>
+  <ul class="footer-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <p class="footer-copy">© 2026 TechNova. All rights reserved.</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  document.getElementById('submitBtn').addEventListener('click', function() {
+    const firstName = document.getElementById('firstName').value.trim();
+    const lastName  = document.getElementById('lastName').value.trim();
+    const email     = document.getElementById('email').value.trim();
+    const service   = document.getElementById('service').value;
+    const message   = document.getElementById('message').value.trim();
+    const msg       = document.getElementById('formMsg');
+
+    // Basic validation
+    if (!firstName || !lastName || !email || !service || !message) {
+      msg.style.display = 'block';
+      msg.style.background = 'rgba(255,80,80,0.08)';
+      msg.style.borderColor = 'rgba(255,80,80,0.2)';
+      msg.style.color = '#ff6b6b';
+      msg.textContent = '⚠ Please fill in all required fields before submitting.';
+      return;
+    }
+
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(email)) {
+      msg.style.display = 'block';
+      msg.style.background = 'rgba(255,80,80,0.08)';
+      msg.style.borderColor = 'rgba(255,80,80,0.2)';
+      msg.style.color = '#ff6b6b';
+      msg.textContent = '⚠ Please enter a valid email address.';
+      return;
+    }
+
+    // Success
+    msg.style.display = 'block';
+    msg.style.background = 'rgba(0,229,255,0.08)';
+    msg.style.borderColor = 'rgba(0,229,255,0.2)';
+    msg.style.color = 'var(--accent)';
+    msg.textContent = '✓ Thank you! Your message has been sent. We\'ll get back to you within 24 hours.';
+
+    this.textContent = 'Message Sent ✓';
+    this.style.opacity = '0.7';
+    this.disabled = true;
+  });
+</script>
+</body>
+</html>
